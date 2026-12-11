@@ -2,7 +2,7 @@
 
 **Your AI agent reads things you can't.** HiddenInk scans AGENTS.md, CLAUDE.md, skills, Cursor rules and MCP configs for invisible text, prompt injection and risky commands, before your coding agent obeys them.
 
-Live: https://hiddenink.vercel.app
+Live: https://hiddenink-akshaj.vercel.app
 
 ![HiddenInk under the UV lamp](docs/screenshot.png)
 
